@@ -1,0 +1,54 @@
+{
+  "PlayerData": {
+    "list": [
+      {
+        "ID": 1,
+        "Forename": "Lionel",
+        "Surname": "Messi",
+        "ImageURL": "<https://www.diez.hn/binrepository/601x900/0c0/0d0/none/3014757/MFJB/Messi.2356_DZ983080_MG92985070.jpg>"
+      },
+      {
+        "ID": 2,
+        "Forename": "Mateo",
+        "Surname": "Lima",
+        "ImageURL": "<https://drive.google.com/file/d/1TNcaxzmCNUxSuJX8UbDOc4xHfOW6ywPM/view?usp=drivesdk>"
+      }
+    ]
+  },
+  "ClubData": {
+    "list": [
+      {
+        "ID": 1,
+        "Name": "FC BARCELONA",
+        "ShortName": "BCN",
+        "ImageURL": "<https://drive.google.com/file/d/1aMZLaQ_sC4alOmiyoklq9Z_PNHyj4ap7/view?usp=drivesdk>"
+      }
+    ]
+  },
+  "LeagueData": {
+    "list": [
+      {
+        "ID": 28,
+        "Name": "Laliga",
+        "ImageURL": "<https://drive.google.com/file/d/1jL1seDBaRkqqiqHbeGLHXZ7qxLpGDFRR/view?usp=drivesdk>"
+      }
+    ]
+  },
+  "CupData": {
+    "list": [
+      {
+        "ID": 2,
+        "Name": "Copa del Rey",
+        "ImageURL": "<https://drive.google.com/file/d/1jL1seDBaRkqqiqHbeGLHXZ7qxLpGDFRR/view?usp=drivesdk>"
+      }
+    ]
+  },
+  "StadiumData": {
+    "list": [
+      {
+        "ID": 1,
+        "Name": "Estadi Johan Cruyff"
+      }
+    ]
+  }
+}
